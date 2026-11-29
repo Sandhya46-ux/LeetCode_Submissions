@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0322-coin-change) |
 | [0463-island-perimeter](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0463-island-perimeter) |
+| [0547-number-of-provinces](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0733-flood-fill) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/1971-find-if-path-exists-in-graph) |
@@ -272,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0463-island-perimeter) |
+| [0547-number-of-provinces](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0733-flood-fill) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/1971-find-if-path-exists-in-graph) |
@@ -279,11 +281,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0200-number-of-islands) |
+| [0547-number-of-provinces](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0547-number-of-provinces) |
 | [0997-find-the-town-judge](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/1971-find-if-path-exists-in-graph) |
