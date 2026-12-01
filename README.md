@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0368-largest-divisible-subset](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0368-largest-divisible-subset) |
 | [0509-fibonacci-number](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0877-stone-game) |
+| [1201-ugly-number-iii](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/1201-ugly-number-iii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3908-valid-digit-number](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/3908-valid-digit-number) |
 ## Memoization
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/1201-ugly-number-iii) |
 ## Hash Table
 |  |
 | ------- |
@@ -190,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0300-longest-increasing-subsequence) |
 | [0354-russian-doll-envelopes](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0354-russian-doll-envelopes) |
+| [1201-ugly-number-iii](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/1201-ugly-number-iii) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -294,4 +297,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0997-find-the-town-judge](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/1971-find-if-path-exists-in-graph) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
