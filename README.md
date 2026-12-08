@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0695-max-area-of-island](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0733-flood-fill) |
+| [0740-delete-and-earn](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0746-min-cost-climbing-stairs) |
 | [0877-stone-game](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0904-fruit-into-baskets) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0518-coin-change-ii) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0673-number-of-longest-increasing-subsequence) |
+| [0740-delete-and-earn](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0746-min-cost-climbing-stairs) |
 | [0877-stone-game](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0877-stone-game) |
 | [1035-uncrossed-lines](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/1035-uncrossed-lines) |
@@ -116,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0001-two-sum) |
 | [0041-first-missing-positive](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0041-first-missing-positive) |
+| [0740-delete-and-earn](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0740-delete-and-earn) |
 | [0904-fruit-into-baskets](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0904-fruit-into-baskets) |
 | [0997-find-the-town-judge](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0997-find-the-town-judge) |
 | [1048-longest-string-chain](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/1048-longest-string-chain) |
