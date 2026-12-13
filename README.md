@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0009-palindrome-number) |
 | [0062-unique-paths](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0070-climbing-stairs) |
 | [0368-largest-divisible-subset](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0368-largest-divisible-subset) |
