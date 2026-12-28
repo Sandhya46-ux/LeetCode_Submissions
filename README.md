@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0740-delete-and-earn](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0746-min-cost-climbing-stairs) |
+| [0788-rotated-digits](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0788-rotated-digits) |
 | [0877-stone-game](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0877-stone-game) |
 | [1035-uncrossed-lines](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/1035-uncrossed-lines) |
 | [1043-partition-array-for-maximum-sum](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/1043-partition-array-for-maximum-sum) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0070-climbing-stairs) |
 | [0368-largest-divisible-subset](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0368-largest-divisible-subset) |
 | [0509-fibonacci-number](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0509-fibonacci-number) |
+| [0788-rotated-digits](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0788-rotated-digits) |
 | [0877-stone-game](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/0877-stone-game) |
 | [1137-n-th-tribonacci-number](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/1137-n-th-tribonacci-number) |
 | [1201-ugly-number-iii](https://github.com/Sandhya46-ux/LeetCode_Submissions/tree/master/1201-ugly-number-iii) |
